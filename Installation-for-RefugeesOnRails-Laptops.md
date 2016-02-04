@@ -3,6 +3,7 @@
 1. First wipe the Disk with [dban](http://www.dban.org/) (unless the disk has already been wiped)
 2. Install Ubuntu normally
    * Use the Desktop Version of [Ubuntu 14.04.3 LTS 64bit](http://releases.ubuntu.com/14.04.3/ubuntu-14.04.3-desktop-amd64.iso)
+   * Select a keyboard layout matching the physical keyboard on the machine
    * Name: `ReDI-School`
    * username: `ubuntu`
    * password `123456` (ask student to change the password using command `passwd`)
