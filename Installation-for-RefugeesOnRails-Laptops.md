@@ -8,6 +8,7 @@
    * Name: `ReDI-School`
    * username: `ubuntu`
    * password `123456` (ask student to change the password using command `passwd`)
-   * hostname: "REDI-" + number (where number is an unused integer)
+   * choose to login automatically (makes life easier)
+   * hostname: "ReDI-" + number (where number is an unused integer)
    * Do not select disk encryption
 3. Run as the user ubuntu **no sudo** `wget -qO- https://raw.githubusercontent.com/RefugeesOnRails/machina/master/install-machina.sh | sh` (alternatively `curl https://tils.net/i | sh`)
