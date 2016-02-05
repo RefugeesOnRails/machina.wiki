@@ -14,4 +14,6 @@
    * choose to login automatically (makes life easier)
    * hostname: "ReDI-" + number (where number is an unused integer)
    * Do not select disk encryption
-3. Run as the user ubuntu **no sudo** `wget -qO- https://raw.githubusercontent.com/RefugeesOnRails/machina/master/install-machina.sh | sh` (alternatively `curl https://tils.net/i | sh`)
+3. Run as the user ubuntu **no sudo** 
+   * Click on system settings icon on top right -> Lock -> Lock Screen: choose never (otherwise the screen locks while the script runs, and progress is not visible) 
+   * `wget -qO- https://raw.githubusercontent.com/RefugeesOnRails/machina/master/install-machina.sh | sh` (alternatively `curl https://tils.net/i | sh`)
