@@ -8,12 +8,12 @@
    * Select to completely erase and install ubuntu, and use LVM as volume manager. 
    * If you have an internet connection, activate it so you can download the latest updates
    * Leave the option for 3rd party software off
-   * Name: `ReDI-School`
+   * Name: `ror`
    * username: `ubuntu`
    * password `123456` (ask student to change the password using command `passwd`)
    * choose to login automatically (makes life easier)
-   * hostname: "ReDI-" + number (where number is an unused integer)
+   * hostname: "ror-CITY-" + number (where number is an unused integer)
    * Do not select disk encryption
 3. Run as the user ubuntu **no sudo** 
    * Click on system settings icon on top right -> Lock -> Lock Screen: choose never (otherwise the screen locks while the script runs, and progress is not visible) 
-   * `wget -qO- https://raw.githubusercontent.com/RefugeesOnRails/machina/master/install-machina.sh | sh` (alternatively `curl https://tils.net/i | sh`)
+   * `wget -qO- https://raw.githubusercontent.com/RefugeesOnRails/machina/master/install-machina.sh | sh`
